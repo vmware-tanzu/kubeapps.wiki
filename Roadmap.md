@@ -14,8 +14,9 @@ This serves as a high-level roadmap for the Kubeapps project. The [milestone lab
 - Improved app deployment status
   - Support for workloads other than Deployments
 - e2e browser automation test suite
-- General refactoring and consistency improvements
 - Auth: OIDC Support
+- Explore other authN/authZ options
+  - User/Pass support?
 - App Repository visibility (last updated, errors updating, logs)
 - UX/UI overhaul
 - Improve app deployment and upgrade experience
@@ -28,5 +29,3 @@ This serves as a high-level roadmap for the Kubeapps project. The [milestone lab
   - Merge Service and App Catalogs
 - App deployment progress bar
 - Discover updates for installed apps
-- Explore other authN/authZ options
-  - User/Pass support?
