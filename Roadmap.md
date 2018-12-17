@@ -9,16 +9,13 @@ This serves as a high-level roadmap for the Kubeapps project. The [milestone lab
 - Removal of Service Binding pane from App Deploy/Upgrade forms
 - Lower role-based access control requirements to just namespaced Roles/RoleBindings (removes ClusterRoles/Bindings)
 
-## 1.1.0 (Not Finalized)
+## Planned Features
 
 - Improved app deployment status
   - Support for workloads other than Deployments
 - e2e browser automation test suite
 - General refactoring and consistency improvements
 - Auth: OIDC Support
-
-## 1.2.0 (Not Finalized)
-
 - App Repository visibility (last updated, errors updating, logs)
 - UX/UI overhaul
 - Improve app deployment and upgrade experience
